@@ -1,6 +1,7 @@
 ---
 name: codescan
 description: A skill to scan an unfamilar codebase for malicious or unusual behavior.
+disable-model-invocation: true
 ---
 
 ## Purpose

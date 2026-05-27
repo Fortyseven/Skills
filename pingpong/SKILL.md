@@ -1,6 +1,7 @@
 ---
 name: pingpong
 description: A skill to perform a network ping to a host.
+disable-model-invocation: true
 ---
 
 Use the pingpong skill to test <hostname> (or IP). Run `ping -c 3 <hostname>`.

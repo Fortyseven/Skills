@@ -3,6 +3,7 @@ name: imagedat
 description: A tool to scan and reveal interesting information about images.
 argument-hint: "<path>"
 allowed-tools: read bash(exiftool *) bash(file *) bash(strings *) bash(binwalk *) bash(steghide *) bash(stat *) write edit
+disable-model-invocation: true
 ---
 
 # Scan For Interesting Information
